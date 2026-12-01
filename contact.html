@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="デルタフォースおすすめガイドへの質問や改善案を入力できます。練習用フォームで、入力内容を画面上で確認できます。">
+  <title>お問い合わせ｜デルタフォースおすすめガイド</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文に移動</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html" aria-label="デルタフォースおすすめガイド ホーム">
+        <span class="logo-mark" aria-hidden="true">DF</span>
+        <span>デルタフォース<br><strong>おすすめガイド</strong></span>
+      </a>
+      <input class="menu-toggle" type="checkbox" id="menu-toggle">
+      <label class="menu-button" for="menu-toggle"><span></span><span></span><span></span><b>ナビゲーションを表示</b></label>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html#about">ゲーム概要</a>
+        <a href="index.html#modes">特徴</a>
+        <a href="guide.html">初心者ガイド</a>
+        <a href="contact.html" aria-current="page">お問い合わせ</a>
+        <a class="nav-cta" href="https://www.playdeltaforce.com/" target="_blank" rel="noreferrer">公式サイトへ</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-hero section-shell contact-hero" aria-labelledby="page-title">
+      <h1 id="page-title">お問い合わせ</h1>
+      <p>サイトの内容について、質問や改善のアイデアがあればお聞かせください。</p>
+    </section>
+    <section class="section-shell contact-section" aria-labelledby="form-title">
+      <h2 id="form-title">お問い合わせフォーム</h2>
+      <p id="form-help">練習用のフォームです。架空の情報を使って、入力内容を確認できます。</p>
+      <noscript><p>入力内容の確認には JavaScript が必要です。</p></noscript>
+      <form class="contact-form" id="contact-form" aria-describedby="form-help">
+        <div class="form-field">
+          <label for="name">お名前 <span>必須</span></label>
+          <input id="name" type="text" required maxlength="60">
+        </div>
+        <div class="form-field">
+          <label for="email">メールアドレス <span>必須</span></label>
+          <input id="email" type="email" required maxlength="254" placeholder="sample@example.com">
+        </div>
+        <div class="form-field">
+          <label for="topic">ご用件 <span>必須</span></label>
+          <select id="topic" required>
+            <option value="">選択してください</option>
+            <option>サイトの内容について</option>
+            <option>初心者ガイドの質問</option>
+            <option>サイト改善の提案</option>
+            <option>その他</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="message">お問い合わせ内容 <span>必須</span></label>
+          <textarea id="message" required rows="6" maxlength="1000" aria-describedby="message-help"></textarea>
+          <small id="message-help">1000文字以内で入力してください。</small>
+        </div>
+        <button type="button" class="button button-primary contact-button" id="confirm-button" disabled>入力内容を確認</button>
+      </form>
+      <section class="form-confirmation" id="confirmation" aria-labelledby="confirmation-title" hidden>
+        <h2 id="confirmation-title" tabindex="-1">入力内容の確認</h2>
+        <p>入力内容を確認しました。送信は行われていません。</p>
+        <dl>
+          <dt>お名前</dt><dd id="result-name"></dd>
+          <dt>メールアドレス</dt><dd id="result-email"></dd>
+          <dt>ご用件</dt><dd id="result-topic"></dd>
+          <dt>お問い合わせ内容</dt><dd id="result-message"></dd>
+        </dl>
+        <button type="button" class="button contact-edit" id="edit-button">入力欄に戻る</button>
+      </section>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="site-logo footer-logo"><span class="logo-mark" aria-hidden="true">DF</span><span>デルタフォース<br><strong>おすすめガイド</strong></span></p>
+      <p>このサイトはゲームの魅力を紹介する個人制作のおすすめサイトです。</p>
+      <p class="footer-small">© 2026 Delta Force Recommendation Guide</p>
+    </div>
+  </footer>
+  <script src="contact.js" defer></script>
+</body>
+</html>
